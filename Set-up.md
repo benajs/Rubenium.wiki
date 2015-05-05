@@ -1,5 +1,6 @@
 * Download the attached project as zip file
 * Specify the below details in the Setup.yml file
+
      # Project URL to run the scripts
        URL: "http://www.google.com/"
      # Browser values can be firefox,chrome,ie,safari
