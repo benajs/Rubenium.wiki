@@ -1,13 +1,13 @@
 * Download the attached project as zip file
 * Specify the below details in the Setup.yml file
 
-     # Project URL to run the scripts
-       URL: "http://www.google.com/"
-     # Browser values can be firefox,chrome,ie,safari
-       BROWSER: chrome
-     # Test Scripts will be read from the below file
-       INPUT_FILE: ./Scripts.csv
-     # Directory path of test scripts
-       SCRIPT_DIRECTORY: ./TestScripts/
-     # Project name that will be displayed in Report
-       PROJECT: Rubenium
+   +  # Project URL to run the scripts
+   +    URL: "http://www.google.com/"
+   +  # Browser values can be firefox,chrome,ie,safari
+   +    BROWSER: chrome
+   +  # Test Scripts will be read from the below file
+   +    INPUT_FILE: ./Scripts.csv
+   +  # Directory path of test scripts
+   +   SCRIPT_DIRECTORY: ./TestScripts/
+   +  # Project name that will be displayed in Report
+   +    PROJECT: Rubenium
